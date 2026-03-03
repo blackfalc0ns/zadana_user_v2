@@ -1,0 +1,64 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode/ directory is often included to share settings with others, 
+# but could also be ignored.
+# .vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.podspec
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.[mh]
+**/android/app/src/main/res/values/strings.xml
+**/.flutter-plugins-dependencies
+**/.flutter-plugins
+**/.dart_tool/
+**/build/
+**/pubspec.lock
+# **/ios/Pods/
+# **/macos/Pods/
+
+# Symbolication related
+**/app.*.symbols
+
+# Executable related
+**/DerivedData/
+*.app
+*.apk
+*.aab
+
+# macOS related
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows related
+[Bb]uild/
+/build/
+*.exe
+*.dll
+*.pdb
